@@ -12,6 +12,7 @@ def recommend(movie):
         movie_id=i[0]
 
         recommended_movies.append(movies.iloc[i[0]].title)
+
     return recommended_movies
 
 movies_dict=pickle.load(open('movies.pk1','rb'))
